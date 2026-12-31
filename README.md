@@ -1,45 +1,32 @@
-# EDA on Retail Sales Data
-
-## Internship
-Oasis Infobyte – Data Analytics Internship
+# Sentiment Analysis
 
 ## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) of retail sales data using Python. The main objective is to understand sales trends, customer behaviour, product performance and business insights.
+This project performs sentiment analysis on movie reviews using Python and Machine Learning.
 
-## Tools and Technologies
+## Dataset
+The dataset is collected from the NLTK Movie Reviews corpus. It contains positive and negative movie reviews.
+
+## Tools and Libraries
 - Python
 - Pandas
 - NumPy
+- NLTK
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
+- Scikit-learn
 
-## Project Objectives
-1. Analyze retail sales data.
-2. Identify monthly and quarterly sales trends.
-3. Analyze customer demographics.
-4. Identify top-selling products.
-5. Understand sales performance by category.
-6. Generate useful business insights.
+## Project Steps
+1. Load the movie reviews dataset.
+2. Explore the dataset.
+3. Clean the review text.
+4. Apply TF-IDF vectorization.
+5. Train Naive Bayes and Logistic Regression models.
+6. Evaluate model performance.
+7. Predict sentiment for new reviews.
 
-## Project Workflow
-1. Data Loading
-2. Data Inspection
-3. Data Cleaning
-4. Exploratory Data Analysis
-5. Data Visualization
-6. Business Insights and Conclusion
-
-## Dataset
-Dataset: To be added.
-
-## Results
-Analysis and visualizations will be added after completing the project.
+## Models Used
+- Naive Bayes
+- Logistic Regression
 
 ## Conclusion
-This project aims to identify meaningful patterns in retail sales data and provide data-driven business recommendations.
-
-## Author
-Name: Pratham Vyankatesh Rathod 
-
-Internship: Oasis Infobyte – Data Analytics
+This project classifies movie reviews into positive and negative sentiments using machine learning.
