@@ -40,6 +40,6 @@ Analysis and visualizations will be added after completing the project.
 This project aims to identify meaningful patterns in retail sales data and provide data-driven business recommendations.
 
 ## Author
-Name: [Your Full Name]
+Name: Pratham Vyankatesh Rathod 
 
 Internship: Oasis Infobyte – Data Analytics
